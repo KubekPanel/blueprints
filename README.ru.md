@@ -33,4 +33,4 @@ bun run build               # dist/index.json, иконки и пакеты
 Лежат в репо авторов, `.kbp` собирается здесь из проверенного коммита. Каждый новый коммит проверяется
 перед публикацией, но проверка может что-то пропустить, так что смотрите, что ставите.
 
-_Пока тут ничего нет :(_
+- [Horizon](https://github.com/limeskat/kubek-blueprint-horizon) - Minecraft 26.3 server rewritten in Rust. Linux, x86_64 and ARM64

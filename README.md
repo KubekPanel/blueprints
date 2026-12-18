@@ -33,4 +33,4 @@ Made by the Kubek team, files are in [`official/`](official).
 These live in their authors' repos, the `.kbp` is built here from a reviewed commit. Every new commit is
 reviewed before it gets here, but reviews miss things, so look at what you install.
 
-_Nothing here yet :(_
+- [Horizon](https://github.com/limeskat/kubek-blueprint-horizon) - Minecraft 26.3 server rewritten in Rust. Linux, x86_64 and ARM64
